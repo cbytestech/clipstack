@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 # install.sh
-# Installs Clipboard History for the current user. Run it from the folder you downloaded: ./install.sh
+# Installs Clipstack for the current user. Run it from the folder you downloaded: ./install.sh
 set -euo pipefail
 
-UUID="clipboard-history@cbytestech.com"
+UUID="clipstack@cbytestech.com"
 SRC="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/extension"
 DEST="$HOME/.local/share/gnome-shell/extensions/$UUID"
 

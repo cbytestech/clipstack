@@ -1,5 +1,5 @@
 // extension/prefs.js
-// Settings window (Extensions app > Clipboard History > Settings).
+// Settings window (Extensions app > Clipstack > Settings).
 
 import Adw from 'gi://Adw';
 import Gio from 'gi://Gio';
@@ -7,7 +7,7 @@ import Gtk from 'gi://Gtk';
 
 import {ExtensionPreferences, gettext as _} from 'resource:///org/gnome/Shell/Extensions/js/extensions/prefs.js';
 
-export default class ClipboardHistoryPrefs extends ExtensionPreferences {
+export default class ClipstackPrefs extends ExtensionPreferences {
     fillPreferencesWindow(window) {
         const settings = this.getSettings();
         const page = new Adw.PreferencesPage();

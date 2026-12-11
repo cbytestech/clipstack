@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- extension/schemas/org.gnome.shell.extensions.clipboard-history.gschema.xml -->
+<!-- extension/schemas/org.gnome.shell.extensions.clipstack.gschema.xml -->
 <schemalist>
-  <schema id="org.gnome.shell.extensions.clipboard-history"
-          path="/org/gnome/shell/extensions/clipboard-history/">
+  <schema id="org.gnome.shell.extensions.clipstack"
+          path="/org.gnome.shell.extensions.clipstack/">
 
     <key name="toggle-popup" type="as">
       <default>['&lt;Super&gt;v']</default>

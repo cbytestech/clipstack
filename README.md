@@ -1,10 +1,10 @@
-# Clipboard History for Ubuntu (GNOME)
+# Clipstack: clipboard history for Ubuntu (GNOME)
 
 Windows has Win+V: a list of the last things you copied, so you can paste something from ten minutes ago. Ubuntu doesn't. This adds it.
 
 Press **Super+V** (the Windows key + V) and a list pops up at your mouse with the last 50 things you copied, text and images. Pick one and it pastes into the window you were in.
 
-![The clipboard history popup](docs/popup.png)
+![The Clipstack popup](docs/popup.png)
 
 ## What it does
 
@@ -14,7 +14,7 @@ Press **Super+V** (the Windows key + V) and a list pops up at your mouse with th
 - **Pastes for you** into the app you were in. Terminals get Ctrl+Shift+V automatically.
 - **Private mode** pauses recording (top bar icon > Private mode).
 - **Skips passwords.** Copies from KeePassXC (and other managers that mark copies as secret) are never saved, and you can list apps to ignore.
-- Saves history to `~/.local/share/clipboard-history`, readable only by you. You can turn off keeping it across logouts.
+- Saves history to `~/.local/share/clipstack`, readable only by you. You can turn off keeping it across logouts.
 
 ## Install
 
@@ -22,7 +22,7 @@ Needs Ubuntu 24.04 or newer (GNOME 45 to 50). Tested on Ubuntu 26.04 (GNOME 50, 
 
 1. Download this repository: the green **Code** button > **Download ZIP**, then unzip it. Or:
    ```bash
-   git clone https://github.com/cbytestech/clipboard-history.git
+   git clone https://github.com/cbytestech/clipstack.git
    ```
 2. In a terminal, in that folder:
    ```bash
@@ -57,7 +57,7 @@ GNOME already uses Super+V to open the notification list. While this extension i
 ./uninstall.sh
 ```
 
-Then log out and back in. Your saved history stays in `~/.local/share/clipboard-history`; delete that folder if you want it gone too.
+Then log out and back in. Your saved history stays in `~/.local/share/clipstack`; delete that folder if you want it gone too.
 
 ## Good to know
 
@@ -67,9 +67,9 @@ Then log out and back in. Your saved history stays in `~/.local/share/clipboard-
 
 ## Troubleshooting
 
-- **Super+V still opens notifications:** log out and back in once after installing. Check it's on: `gnome-extensions info clipboard-history@cbytestech.com`.
+- **Super+V still opens notifications:** log out and back in once after installing. Check it's on: `gnome-extensions info clipstack@cbytestech.com`.
 - **Picking an item doesn't paste:** some apps ignore simulated key presses. The item is still on your clipboard; press Ctrl+V yourself. Or turn off "Paste when picked" in Settings.
-- **Errors:** `journalctl --user -b | grep -i clipboard-history`
+- **Errors:** `journalctl --user -b | grep -i clipstack`
 
 ## License
 

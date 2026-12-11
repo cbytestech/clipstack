@@ -1,9 +1,9 @@
 {
-  "uuid": "clipboard-history@cbytestech.com",
-  "name": "Clipboard History",
+  "uuid": "clipstack@cbytestech.com",
+  "name": "Clipstack",
   "description": "A Windows-style clipboard history for GNOME. Press Super+V to see the last things you copied (text and images), search them, pin the ones you keep using, and paste any of them into the window you were in. Skips password managers and has a private mode.",
   "shell-version": ["45", "46", "47", "48", "49", "50"],
-  "settings-schema": "org.gnome.shell.extensions.clipboard-history",
-  "url": "https://github.com/cbytestech/clipboard-history",
+  "settings-schema": "org.gnome.shell.extensions.clipstack",
+  "url": "https://github.com/cbytestech/clipstack",
   "version": 1
 }
