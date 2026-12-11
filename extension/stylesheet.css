@@ -1,0 +1,76 @@
+/* extension/stylesheet.css */
+
+.clip-popup {
+  width: 400px;
+  max-height: 520px;
+  padding: 10px;
+  spacing: 8px;
+  border-radius: 14px;
+  background-color: rgba(36, 36, 40, 0.97);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
+  color: #f2f2f2;
+}
+
+.clip-header { spacing: 6px; }
+
+.clip-search {
+  border-radius: 8px;
+  padding: 6px 10px;
+}
+
+.clip-status,
+.clip-footer {
+  font-size: 0.85em;
+  color: rgba(255, 255, 255, 0.55);
+  padding: 2px 4px;
+}
+
+.clip-footer { text-align: center; }
+
+.clip-scroll { max-height: 400px; }
+
+.clip-list { spacing: 4px; }
+
+.clip-row {
+  padding: 8px 10px;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.04);
+  text-align: left;
+}
+
+.clip-row:hover { background-color: rgba(255, 255, 255, 0.08); }
+
+.clip-row:selected {
+  background-color: rgba(53, 132, 228, 0.35);
+  box-shadow: inset 0 0 0 1px rgba(53, 132, 228, 0.8);
+}
+
+.clip-row > StBoxLayout { spacing: 8px; }
+
+.clip-text {
+  max-height: 2.9em;   /* two lines, then … */
+}
+
+.clip-thumb {
+  width: 96px;
+  height: 64px;
+  border-radius: 6px;
+  background-size: contain;
+  background-color: rgba(0, 0, 0, 0.25);
+}
+
+.clip-image-label { color: rgba(255, 255, 255, 0.6); }
+
+.clip-icon-button {
+  padding: 4px;
+  border-radius: 6px;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.clip-icon-button:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+}
+
+.clip-pin.pinned { color: #f6a623; }
